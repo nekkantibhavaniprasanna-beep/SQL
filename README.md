@@ -1,1 +1,1 @@
-# SQL
+# SQL Interview questions in leetcode
